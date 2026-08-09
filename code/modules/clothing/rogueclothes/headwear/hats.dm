@@ -407,6 +407,13 @@
 	detail_tag = "_detail"
 	detail_color = COLOR_RED
 
+/obj/item/clothing/head/roguetown/flamboyant
+	name = "flamboyant hat"
+	desc = "A luxurious purple feathered hat with wide brim."
+	icon_state = "flamboyant"
+	item_state = "flamboyant"
+	sewrepair = TRUE
+
 /obj/item/clothing/head/roguetown/wizhat
 	name = "wizard hat"
 	desc = "Used to distinguish dangerous wizards from senile old men."
@@ -492,6 +499,11 @@
 	name = "shawl"
 	desc = "Keeps the hair in check, and looks proper."
 	icon_state = "shawl"
+
+/obj/item/clothing/head/roguetown/turban
+	name = "turban"
+	desc = "A long, continuous strip of cloth that is wrapped around the top of a persons head. It is worn mostly in the southern reaches of Psydonia."
+	icon_state = "turban"
 
 /obj/item/clothing/head/roguetown/articap
 	name = "artificer's cap"
