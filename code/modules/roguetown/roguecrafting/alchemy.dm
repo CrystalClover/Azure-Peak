@@ -264,7 +264,7 @@
 	result = list(/obj/item/natural/cloth/bandage)
 	reqs = list(
 		/obj/item/natural/cloth = 1,
-		/obj/item/alch/bonemeal = 1,
+		/obj/item/natural/bonemeal = 1,
 		)
 	craftdiff = 2
 	subtype_reqs = FALSE //so you dont craft bandages from bandages

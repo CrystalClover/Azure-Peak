@@ -189,6 +189,8 @@ GLOBAL_LIST_EMPTY(soil_list)
 	var/fertilize_amount = 0
 	if(istype(attacking_item, /obj/item/ash))
 		fertilize_amount = 80
+	else if (istype(attacking_item, /obj/item/natural/bonemeal))
+		fertilize_amount = 100
 	else if (istype(attacking_item, /obj/item/natural/poo))
 		fertilize_amount = 150
 	else if (istype(attacking_item, /obj/item/compost))

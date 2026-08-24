@@ -162,6 +162,7 @@
 	twohands_required = FALSE
 	gripped_intents = null
 	slot_flags = ITEM_SLOT_MOUTH|ITEM_SLOT_HIP
+	mill_result = /obj/item/natural/bonemeal
 	bundletype = /obj/item/natural/bundle/bone
 
 /obj/item/natural/bone/Initialize(mapload)
@@ -179,6 +180,15 @@
 /obj/item/natural/bone/get_mechanics_examine(mob/user)
 	. = ..()
 	. += span_info("Bones are chiefly obtained by butchering most animals. To butcher an animal, middle-click it with a knife without any miracles, spells, or special intents selected. The higher your Butchering skill, the more you'll carve.")
+
+/obj/item/natural/bonemeal
+	name = "bone powder"
+	icon_state = "bonemeal"
+	desc = "A powder made from ground bones, commonly used in farming."
+	w_class = WEIGHT_CLASS_TINY
+	firefuel = null
+	force = 0
+	throwforce = 0
 
 /obj/item/natural/hide/cured
 	name = "cured leather"

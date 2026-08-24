@@ -98,7 +98,7 @@
 	minor_pot = /datum/alch_cauldron_recipe/per_potion
 
 /obj/item/alch/bonemeal
-	name = "bone meal"
+	name = "Alchemical Bone Powder"
 	icon_state = "bonemeal"
 	sellprice = 2
 	major_pot = /datum/alch_cauldron_recipe/mana_potion
